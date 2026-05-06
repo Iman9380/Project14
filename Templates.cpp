@@ -56,8 +56,4 @@ int main() {
 
 
 
-// Output:
-// Half of 5 (int): 2 //  Focus copilot your output is totally wrong, it should be 3 because 5 divided by 2 is 2.5 and rounded to the nearest whole number is 3
-// Half of 4 (int): 2 
-// Half of 5.5 (double): 2.75
-// Half of 10.8 (float): 5.4
+
